@@ -1,5 +1,5 @@
 1. Ship Piloting
-    * Undock 
+    * Undock  
     * Move X Y location within system
     * Dock
     * Jump new system
@@ -15,6 +15,20 @@
 
 3. Agents
     * Basic trading agent (Buy low - travel - sell high)
+
+4. Resources
+    * T1 Basic raw resource
+    * T2 Refined resource
+    * T3 Constructed component resource
+    * T4 Finished item resource
+
+5. Blueprints
+   * Conversion of resources to new types
+   * Efficiency of conversion, based upon production facility and agent in charge.
+
+
+
+
 
 
 
