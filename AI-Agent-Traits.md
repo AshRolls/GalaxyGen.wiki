@@ -10,9 +10,9 @@
 ## Research
 Adapt from http://www.ckiiwiki.com/Traits
 
-Diplomacy
-Martial	
-Stewardship	
-Intrigue	
-Learning
+* Diplomacy
+* Martial	
+* Stewardship	
+* Intrigue	
+* Learning
 
