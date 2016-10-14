@@ -1,0 +1,1 @@
+http://www.ckiiwiki.com/Traits
