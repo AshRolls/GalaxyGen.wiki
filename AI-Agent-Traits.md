@@ -1,1 +1,2 @@
-http://www.ckiiwiki.com/Traits
+Adapt from http://www.ckiiwiki.com/Traits
+
