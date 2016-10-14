@@ -8,11 +8,13 @@
 * Zealotry - Offence at entities with opposing beliefs. Adaptability of personal beliefs
 
 ## Research
-Adapt from http://www.ckiiwiki.com/Traits
+http://www.ckiiwiki.com/Traits
 
 * Diplomacy
 * Martial	
 * Stewardship	
 * Intrigue	
 * Learning
+
+http://dwarffortresswiki.org/index.php/DF2014:Personality_trait
 
