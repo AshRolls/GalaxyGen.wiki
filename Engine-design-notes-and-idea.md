@@ -1,1 +1,0 @@
-In game tick is 1 hour;
