@@ -1,10 +1,10 @@
 # Structure
 
-Agent ---> Corp
+---- Agent ---> Corp
 
-      ---> State
+           ---> State
 
-      ---> Individual
+           ---> Individual
 
 Individuals and Corps are taxed by the State.
 States and Corps pay Individuals for service.
